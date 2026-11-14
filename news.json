@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "updated_at": "2026-11-14",
+  "items": [
+    {
+      "id": "aurora-2",
+      "tag": "РЕЛІЗ",
+      "tag_en": "RELEASE",
+      "title": "Новий Aurora Launcher 2.0 вже доступний",
+      "title_en": "Brand-New Aurora Launcher 2.0 Is Out",
+      "body": "Ми випустили абсолютно новий лаунчер — швидкий, з новим інтерфейсом, автоматичним встановленням усього необхідного, автооновленнями та повною підтримкою Windows і macOS. Завантажуйте й заходьте у гру в один клік!",
+      "body_en": "We've released a completely redesigned launcher — fast, clean, with automatic setup of everything needed to play, built-in updates, and full Windows & macOS support. Jump in with a single click!",
+      "date": "2.0.0",
+      "date_en": "2.0.0",
+      "tone": "ok",
+      "link": "https://github.com/lloy9d/aurora/releases/latest"
+    },
+    {
+      "id": "season-9",
+      "tag": "СЕЗОН 9",
+      "tag_en": "SEASON 9",
+      "title": "Попереду новий 9-й сезон Politime",
+      "title_en": "Politime Season 9 Is Coming",
+      "body": "Готуйтеся до нової подорожі! У 9-му сезоні на вас чекають нові моди, свіжий старт і нові історії на сервері. Слідкуйте за анонсами та датою відкриття в нашому Discord.",
+      "body_en": "Get ready for a brand-new journey! Season 9 brings fresh mods, a clean start, and new stories across the server. Follow announcements and the launch date in our Discord.",
+      "date": "Скоро",
+      "date_en": "Soon",
+      "tone": "info",
+      "link": "https://discord.ptime.pp.ua"
+    }
+  ]
+}
